@@ -4,39 +4,39 @@ package com.pdm0126.taller1_00045824.module
 val quizQuestions = listOf(
     Question(
         id = 1,
-        question = "¿Cuál fue el primer dispositivo Android en venderse comercialmente?",
+        question = "¿Cuál fue uno de los objetivos principales de Android en el momento de su creación en 2003?",
         options = listOf(
-            "HTC Dream (T-Mobile G1)",
-            "Motorola Droid",
-            "Samsung Galaxy S",
-            "HTC Hero"
+            "Mejorar el rendimiento de videojuegos móviles",
+            "Crear dispositivos más consistentes con la localización y preferencias del usuario",
+            "Desarrollar un sistema exclusivo para tablets",
+            "Integrar servicios de Google desde el inicio"
         ),
-        correctAnswer = "HTC Dream (T-Mobile G1)",
-        funFact = "El HTC Dream fue lanzado en octubre de 2008, tenía teclado físico deslizable y apenas 192 MB de RAM."
+        correctAnswer = "Crear dispositivos más consistentes con la localización y preferencias del usuario",
+        funFact = "Desde su origen, Android no nació pensando en apps o diseño, sino en adaptarse al usuario mediante su ubicación y preferencias, algo que hoy sigue siendo clave."
     ),
     Question(
         id = 2,
-        question = "¿A partir de qué versión Google dejó de anunciar públicamente los nombres de postre de Android?",
+        question = "¿Qué evento marcó la presentación oficial de Android antes de su primer lanzamiento comercial?",
         options = listOf(
-            "Android 9 Pie",
-            "Android 10",
-            "Android 11",
-            "Android 8 Oreo"
+            "Google I/O 2008",
+            "Compra de Android por Google",
+            "Presentación del Open Handset Alliance",
+            "Lanzamiento del HTC Dream"
         ),
-        correctAnswer = "Android 10",
-        funFact = "Internamente Android 10 se llamó 'Queen Cake'. Google cambió para facilitar la pronunciación global del nombre."
+        correctAnswer = "Presentación del Open Handset Alliance",
+        funFact = "En ese evento participaron empresas como HTC, Samsung, Qualcomm y T-Mobile, mostrando que Android nació como un proyecto colaborativo desde el inicio."
     ),
     Question(
         id = 3,
-        question = "¿Qué versión de Android introdujo el modo oscuro nativo a nivel de sistema?",
+        question = "¿Qué característica específica hizo que Android 9.0 Pie fuera diferente a otras versiones?",
         options = listOf(
-            "Android 8 Oreo",
-            "Android 9 Pie",
-            "Android 10",
-            "Android 11"
+            "Fue la unica versión con inteligencia artificial",
+            "Fue la primera versión optimizada para gama baja",
+            "Fue la última versión con nombre de dulce",
+            "Fue la primera en incluir modo oscuro"
         ),
-        correctAnswer = "Android 10",
-        funFact = "Antes de Android 10, fabricantes como Samsung ya ofrecían modo oscuro propio, pero no era parte del sistema base."
+        correctAnswer = "Fue la última versión con nombre de dulce",
+        funFact = "AA partir de Android 10, Google dejó de usar nombres de postres, rompiendo una tradición que había acompañado al sistema desde sus primeras versiones."
     )
 )
 
